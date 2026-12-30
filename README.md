@@ -14,7 +14,7 @@ I studied Sociology at Srinakharinwirot University and I'm now doing a Master's 
 - 🧩 Building websites and learning tools
 
 ### 🛠 Projects
-- 🌐 [**Personal website**](https://sunsky220.github.io/) — profile, portfolio, certificates and archive (EN/TH)
+- 🌐 [**Personal website**](https://siravit-lee.com/) — profile, portfolio, certificates and archive (EN/TH)
 - 🇯🇵 [**JP N5 Learning**](https://sunsky220.github.io/Open-Source-JLPT-N5-For-Practice-and-Learning/) — free, open-source JLPT N5–N4 practice platform
 ### 🌏 Languages
 Thai (native) · English · Japanese (learning)
